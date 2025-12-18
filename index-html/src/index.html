@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flow Café & บ้านรักรถ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Kanit', sans-serif; scroll-behavior: smooth; }
+        .bg-navy { background-color: #1E3A8A; }
+        .text-navy { color: #1E3A8A; }
+        /* สไตล์สำหรับการสไลด์แนวนอน */
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <div class="bg-navy text-white py-12 px-6 text-center shadow-inner">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4 uppercase tracking-wider">Flow Café & บ้านรักรถ</h2>
+        <p class="text-blue-200 text-lg md:text-xl font-light italic">" ดูแลรถด้วยใจ พักผ่อนไปกับกาแฟแก้วโปรด "</p>
+    </div>
+
+    <nav class="bg-white/95 shadow-md sticky top-0 z-50 border-b border-blue-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-navy rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-lg">F</div>
+                <h1 class="text-xl font-bold text-navy uppercase tracking-tighter">Flow <span class="text-blue-500">& บ้านรักรถ</span></h1>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="hidden md:block text-right mr-4 border-r pr-4 border-slate-200">
+                    <p class="text-[11px] font-bold text-navy uppercase">เปิด จันทร์ - เสาร์ 09:00 - 17:00</p>
+                    <p class="text-[10px] text-red-500 font-bold">* คาเฟ่ปิดทุกวันพุธ *</p>
+                </div>
+                <a href="http://maps.google.com" target="_blank" class="bg-red-500 text-white px-4 py-2 rounded-full text-sm font-bold shadow-md hover:bg-red-600 transition flex items-center gap-2">
+                    <i class="fa-solid fa-location-arrow"></i> นำทาง GPS
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container mx-auto py-16 px-6">
+        <div class="text-center mb-10">
+            <h3 class="text-2xl font-bold text-navy flex items-center justify-center gap-2 italic">
+                <i class="fa-solid fa-car-on text-blue-500"></i> บริการล้างรถทำความสะอาด
+            </h3>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto text-slate-800">
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 border-t-4 border-navy hover:shadow-lg transition">
+                <h4 class="font-bold text-xl mb-2 text-navy">Standard Wash</h4>
+                <p class="text-4xl font-bold text-blue-600 mb-4">250.-</p>
+                <ul class="text-left space-y-3 text-sm text-slate-600 mb-6 font-light">
+                    <li><i class="fa-solid fa-circle-check text-green-500 mr-2"></i> ล้างสีภายนอก + ฉีดซุ้มล้อ</li>
+                    <li><i class="fa-solid fa-circle-check text-green-500 mr-2"></i> ดูดฝุ่นภายใน + เช็ดแผงคอนโซล</li>
+                    <li><i class="fa-solid fa-circle-check text-green-500 mr-2"></i> ลงน้ำยาเคลือบเงายาง</li>
+                </ul>
+            </div>
+            <div class="bg-blue-50 p-8 rounded-3xl border-2 border-blue-400 relative hover:shadow-lg transition">
+                <div class="absolute -top-3 right-8 bg-blue-600 text-white px-4 py-1 rounded-full text-xs font-bold uppercase shadow-md">แนะนำเป็นพิเศษ</div>
+                <h4 class="font-bold text-xl mb-2 text-navy">Premium Wax</h4>
+                <p class="text-4xl font-bold text-blue-600 mb-4">550.-</p>
+                <ul class="text-left space-y-3 text-sm text-slate-600 mb-6 font-light">
+                    <li><i class="fa-solid fa-circle-check text-green-500 mr-2"></i> รวมรายการ Standard Wash ทั้งหมด</li>
+                    <li><i class="fa-solid fa-star text-yellow-500 mr-2"></i> เคลือบสีด้วย Wax Premium เงางามพิเศษ</li>
+                    <li><i class="fa-solid fa-circle-check text-green-500 mr-2"></i> อบโอโซนกำจัดกลิ่นและเชื้อโรค</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-16 px-6 border-y border-slate-200">
+        <div class="container mx-auto flex flex-col md:flex-row gap-12 items-center">
+            <div class="md:w-1/2">
+                <h3 class="text-2xl font-bold text-navy mb-6 italic border-l-4 border-blue-500 pl-4">Signature Menu @ Flow Café</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center border-b pb-3 hover:bg-slate-50 transition p-2 rounded-lg">
+                        <p class="font-bold text-navy">Dirty Coffee <span class="block text-xs text-slate-400 font-normal">สูตรนุ่มละมุน แยกชั้นนมและกาแฟ</span></p>
+                        <span class="text-navy font-bold">95.-</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b pb-3 hover:bg-slate-50 transition p-2 rounded-lg">
+                        <p class="font-bold text-navy">Caramel Macchiato <span class="block text-xs text-slate-400 font-normal">หอมหวานคาราเมลกลมกล่อม</span></p>
+                        <span class="text-navy font-bold">80.-</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b pb-3 hover:bg-slate-50 transition p-2 rounded-lg">
+                        <p class="font-bold text-navy">Matcha Premium Latte <span class="block text-xs text-slate-400 font-normal">มัทฉะแท้จากญี่ปุ่น หอมเข้มข้น</span></p>
+                        <span class="text-navy font-bold">85.-</span>
+                    </div>
+                </div>
+                <div class="mt-8 flex items-center gap-3 bg-red-50 p-4 rounded-2xl border border-red-100">
+                    <i class="fa-solid fa-clock text-red-500 text-xl"></i>
+                    <div>
+                        <p class="text-sm text-red-600 font-bold">เวลาเปิดคาเฟ่: 09:00 - 17:00 น.</p>
+                        <p class="text-xs text-red-500 font-semibold">* คาเฟ่หยุดทุกวันพุธ *</p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                <img src="https://shorturl.asia/8nM5r" class="rounded-2xl h-64 w-full object-cover shadow-md">
+                <img src="https://shorturl.asia/S5iE9" class="rounded-2xl h-64 w-full object-cover shadow-md mt-6">
+            </div>
+        </div>
+    </section>
+
+    <section id="car-products" class="bg-slate-100 py-20 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-10">
+                <h3 class="text-3xl font-bold text-navy italic uppercase tracking-wider">Product Highlights</h3>
+                <p class="text-slate-500 mt-2">อุปกรณ์ดูแลรถเกรดพรีเมียมแนะนำ (ปัดหน้าจอไปทางซ้ายเพื่อดูเพิ่มเติม)</p>
+            </div>
+            
+            <div class="flex overflow-x-auto gap-6 pb-8 hide-scrollbar snap-x snap-mandatory">
+                
+                <div class="min-w-[280px] md:min-w-[350px] snap-center bg-white p-8 rounded-3xl shadow-sm border border-slate-200 hover:border-blue-400 transition-all">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-spray-can-sparkles text-blue-600 text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-xl text-navy mb-3">ชุดเคลือบเงา & แว็กซ์</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed">น้ำยาเคลือบสีสูตรพิเศษ ช่วยให้รถเงางาม ป้องกันรังสี UV และลดการเกาะของฝุ่นและหยดน้ำ</p>
+                    <div class="mt-6 flex items-center text-xs font-bold text-blue-600">
+                        <i class="fa-solid fa-tag mr-2"></i> มีจำหน่ายที่ร้าน
+                    </div>
+                </div>
+
+                <div class="min-w-[280px] md:min-w-[350px] snap-center bg-white p-8 rounded-3xl shadow-sm border border-slate-200 hover:border-blue-400 transition-all">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-box-tissue text-blue-600 text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-xl text-navy mb-3">ผ้าไมโครไฟเบอร์เกรด A</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed">ผ้าหนานุ่มพิเศษ ซับน้ำไว ไม่ทิ้งรอยขนแมว เหมาะสำหรับเช็ดบอดี้รถและกระจกโดยเฉพาะ</p>
+                    <div class="mt-6 flex items-center text-xs font-bold text-blue-600">
+                        <i class="fa-solid fa-tag mr-2"></i> มีจำหน่ายที่ร้าน
+                    </div>
+                </div>
+
+                <div class="min-w-[280px] md:min-w-[350px] snap-center bg-white p-8 rounded-3xl shadow-sm border border-slate-200 hover:border-blue-400 transition-all">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-wind text-blue-600 text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-xl text-navy mb-3">ยางปัดน้ำฝนซิลิโคน</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed">ใบปัดน้ำฝนพรีเมียม ปัดลื่น เงียบสนิท ทนทานต่อแสงแดดและฝนหนัก มีหลายขนาดสำหรับรถทุกรุ่น</p>
+                    <div class="mt-6 flex items-center text-xs font-bold text-blue-600">
+                        <i class="fa-solid fa-wrench mr-2"></i> มีบริการเปลี่ยนที่ร้าน
+                    </div>
+                </div>
+
+                <div class="min-w-[280px] md:min-w-[350px] snap-center bg-white p-8 rounded-3xl shadow-sm border border-slate-200 hover:border-blue-400 transition-all">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-droplet text-blue-600 text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-xl text-navy mb-3">น้ำยาฉีดกระจกเข้มข้น</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed">ช่วยขจัดคราบแมลงและคราบไขมันบนกระจกหน้า เพิ่มทัศนวิสัยที่ดีในการขับขี่ ถนอมยางปัดน้ำฝน</p>
+                    <div class="mt-6 flex items-center text-xs font-bold text-blue-600">
+                        <i class="fa-solid fa-tag mr-2"></i> สินค้าแนะนำ
+                    </div>
+                </div>
+
+                <div class="min-w-[280px] md:min-w-[350px] snap-center bg-white p-8 rounded-3xl shadow-sm border border-slate-200 hover:border-blue-400 transition-all">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-couch text-blue-600 text-xl"></i>
+                    </div>
+                    <h4 class="font-bold text-xl text-navy mb-3">สเปรย์เคลือบภายใน</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed">น้ำยาถนอมเบาะหนังและคอนโซล ป้องกันการแห้งกรอบจากแสงแดด ให้ผิวสัมผัสดูเหมือนใหม่เสมอ</p>
+                    <div class="mt-6 flex items-center text-xs font-bold text-blue-600">
+                        <i class="fa-solid fa-tag mr-2"></i> มีจำหน่ายที่ร้าน
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-navy text-white py-12 px-6">
+        <div class="container mx-auto grid md:grid-cols-3 gap-10 items-center">
+            <div class="text-center md:text-left">
+                <h4 class="text-2xl font-bold mb-4">Flow & บ้านรักรถ</h4>
+                <p class="text-sm opacity-70 mb-4">ดูแลรถด้วยหัวใจ ให้บริการด้วยคุณภาพพรีเมียม</p>
+                <div class="space-y-2">
+                    <p class="text-lg font-bold text-blue-300">
+                        <i class="fa-solid fa-phone mr-2 text-white"></i> 084-371-7854
+                    </p>
+                    <p class="text-sm opacity-80"><i class="fa-brands fa-line mr-2"></i> @flow_baanrakrod</p>
+                </div>
+            </div>
+            <div class="text-center">
+                <p class="text-sm uppercase tracking-widest opacity-60 mb-4 font-bold text-blue-200">เปิด GPS นำทางมาที่ร้าน</p>
+                <a href="http://maps.google.com" target="_blank" class="inline-block p-5 bg-white/10 rounded-full hover:bg-white/20 transition-all border border-white/20 shadow-2xl transform hover:scale-110">
+                    <i class="fa-solid fa-location-dot text-4xl text-red-400"></i>
+                </a>
+            </div>
+            <div class="text-center md:text-right">
+                <p class="font-bold text-blue-300 mb-2">เวลาทำการ</p>
+                <p class="opacity-80 text-sm">จันทร์ - เสาร์ : 09:00 - 17:00 น.</p>
+                <p class="text-red-400 font-bold mt-1 text-sm">คาเฟ่หยุดทุกวันพุธ</p>
+                <p class="mt-4 text-[10px] opacity-40 uppercase tracking-widest">
+                    © 2024 Flow Café & Baan Rak Rod.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
